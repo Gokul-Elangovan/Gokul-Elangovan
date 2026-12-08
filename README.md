@@ -6,6 +6,7 @@ Currently working as a **AI Engineer at Tata Consultancy Services (TCS)** (1.5+ 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/gokul-elangovan/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-gokulelangovan.netlify.app-00C7B7?style=flat-square&logo=netlify&logoColor=white)](https://gokulelangovan.netlify.app/)
+[![Medium](https://img.shields.io/badge/Medium-gokulelangovan.medium.com-12100E?style=flat-square&logo=medium&logoColor=white)](https://gokulelangovan.medium.com/)
 [![LeetCode](https://img.shields.io/badge/LeetCode-Gokul__Elangovan-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/Gokul_Elangovan/)
 [![Email](https://img.shields.io/badge/Email-gokulelangovan.careers%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:gokulelangovan.careers@gmail.com)
 
