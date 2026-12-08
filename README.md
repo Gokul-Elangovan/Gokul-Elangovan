@@ -2,7 +2,7 @@
 
 **Backend & AI Engineer** focused on building scalable software systems, enterprise AI agents, and production-grade RAG applications.
 
-Currently working as a **Generative AI Engineer at Tata Consultancy Services (TCS)** (1.5+ years), designing multi-agent workflows, MCP servers, and FastAPI backend services in Python — with a security-first approach shaped by penetration-testing experience.
+Currently working as a **AI Engineer at Tata Consultancy Services (TCS)** (1.5+ years), designing multi-agent workflows, MCP servers, and FastAPI backend services in Python — with a security-first approach shaped by penetration-testing experience.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/gokul-elangovan/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-gokulelangovan.netlify.app-00C7B7?style=flat-square&logo=netlify&logoColor=white)](https://gokulelangovan.netlify.app/)
