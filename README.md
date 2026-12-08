@@ -4,11 +4,7 @@
 
 Currently working as a **AI Engineer at Tata Consultancy Services (TCS)** (1.5+ years), designing multi-agent workflows, MCP servers, and FastAPI backend services in Python — with a security-first approach shaped by penetration-testing experience.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gokul-elangovan/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-00C7B7?style=flat-square&logo=netlify&logoColor=white)](https://gokulelangovan.netlify.app/)
-[![Medium](https://img.shields.io/badge/Medium-12100E?style=flat-square&logo=medium&logoColor=white)](https://gokulelangovan.medium.com/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/Gokul_Elangovan/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:gokulelangovan.careers@gmail.com)
+**[Portfolio](https://gokulelangovan.netlify.app/)** · **[LinkedIn](https://www.linkedin.com/in/gokul-elangovan/)** · **[Medium](https://gokulelangovan.medium.com/)** · **[LeetCode](https://leetcode.com/u/Gokul_Elangovan/)** · **[gokulelangovan.careers@gmail.com](mailto:gokulelangovan.careers@gmail.com)**
 
 ---
 
