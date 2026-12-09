@@ -1,6 +1,6 @@
 # Gokul E
 
-**Backend & AI Engineer** focused on building scalable software systems, enterprise AI agents, and production-grade RAG applications.
+**AI Engineer** focused on building scalable software systems, enterprise AI agents, and production-grade RAG applications.
 
 Currently working as an **AI Engineer at Tata Consultancy Services (TCS)** (1.5+ years), designing multi-agent workflows, MCP servers, and FastAPI backend services in Python — with a security-first approach shaped by penetration-testing experience.
 
